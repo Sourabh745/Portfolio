@@ -1,0 +1,58 @@
+export const projects = [
+  {
+    id: "project-1",
+    title: "E-Commerce Platform",
+    description: "A full-featured online store with cart, payments and admin dashboard.",
+    longDescription:
+      "Built a comprehensive e-commerce platform from scratch featuring product listings, advanced search and filtering, shopping cart with persistent state, Stripe payment integration, order tracking, and a full admin dashboard for managing products, orders, and analytics. The platform handles real-time inventory updates and supports multiple payment methods.",
+    category: "Full Stack",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Stripe", "PostgreSQL", "Prisma"],
+    image: "/projects/ecommerce.png",
+    images: [
+      "/projects/ecommerce.png",
+      "/projects/ecommerce.png",
+      "/projects/ecommerce.png",
+      "/projects/ecommerce.png",
+    ],
+    liveUrl: "https://ecommerce-demo.vercel.app",
+    githubUrl: "https://github.com/Sourabh745/ecommerce",
+    featured: true,
+    highlights: [
+      "Stripe payment integration with webhook handling",
+      "Real-time inventory management system",
+      "Admin dashboard with sales analytics",
+      "Responsive design with 95+ Lighthouse score",
+      "Server-side rendering for SEO optimization",
+    ],
+    duration: "3 months",
+    role: "Full Stack Developer",
+    year: "2024",
+  },
+  {
+    id: "project-2",
+    title: "Task Management App",
+    description: "A Kanban-style project management tool with real-time collaboration.",
+    longDescription:
+      "Developed a real-time collaborative task management application inspired by Trello. Features include drag-and-drop task boards, real-time updates across multiple users, task assignments, due dates, labels, comments, and file attachments. Built with a focus on performance and smooth animations.",
+    category: "Full Stack",
+    tags: ["React", "Node.js", "Socket.io", "MongoDB", "Tailwind CSS"],
+    image: "/projects/taskmanager.png",
+    images: [
+      "/projects/taskmanager.png",
+      "/projects/taskmanager.png",
+      "/projects/taskmanager.png",
+    ],
+    liveUrl: "https://taskapp-demo.vercel.app",
+    githubUrl: "https://github.com/Sourabh745/taskapp",
+    featured: true,
+    highlights: [
+      "Real-time collaboration using WebSockets",
+      "Drag and drop with smooth animations",
+      "File upload with cloud storage",
+      "Email notifications for task updates",
+    ],
+    duration: "2 months",
+    role: "Full Stack Developer",
+    year: "2024",
+  },
+];
