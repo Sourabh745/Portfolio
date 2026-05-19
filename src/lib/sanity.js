@@ -1,13 +1,22 @@
 import { createClient } from "next-sanity";
-import imageUrlBuilder from "@sanity/image-url";
+import { createImageUrlBuilder } from "@sanity/image-url";
+
+const projectId = process.env.NEXT_PUBLIC_SANITY_PROJECT_ID;
+const dataset = process.env.NEXT_PUBLIC_SANITY_DATASET || "production";
+const apiVersion = "2024-01-01";
 
 export const client = createClient({
-  projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID,
-  dataset: process.env.NEXT_PUBLIC_SANITY_DATASET || "production",
-  apiVersion: "2024-01-01",
+  projectId,
+  dataset,
+  apiVersion,
   useCdn: true,
 });
 
-const builder = imageUrlBuilder(client);
-
-export const urlFor = (source) => builder.image(source);
+export const urlFor = (source) => {
+  if (!projectId || !dataset) return null;
+  
+  return createImageUrlBuilder({
+    projectId,
+    dataset,
+  }).image(source);
+};
